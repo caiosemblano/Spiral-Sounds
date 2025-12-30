@@ -77,9 +77,6 @@ express-2/
 ## Instalação
 
 1. **Clone ou navegue até o diretório do projeto**
-   ```bash
-   cd express-2
-   ```
 
 2. **Instale as dependências**
    ```bash
